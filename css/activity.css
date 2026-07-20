@@ -1,0 +1,24 @@
+margin: 0; padding: 30px;
+
+.banner img{
+
+max-width: 1000px;
+
+height: auto;
+}
+.banner{
+
+display: flex;
+
+justify-content: center;
+
+align-items: baseline;
+}
+main{
+
+main
+
+display: flex; justify-content: center;
+
+div img{ max-width: 1000px; height: auto;}
+}
